@@ -1,0 +1,46 @@
+{
+  "rows": [
+    [
+      "Food/Rice/17.jpg",
+      "Food/Rice/17.jpg",
+      "Food/Rice/17.jpg",
+      "Food/Rice/11.jpg",
+      "Food/Rice/11.jpg",
+      "Food/Rice/11.jpg",
+      "Food/Rice/13.jpg"
+    ],
+    [
+      "Food/Rice/12.jpg",
+      "Food/Rice/12.jpg",
+      "Food/Rice/12.jpg",
+      "Food/Rice/12.jpg",
+      "Food/Rice/21.jpg",
+      "Food/Rice/21.jpg",
+      "Food/Rice/21.jpg",
+      "Food/Rice/21.jpg",
+      "Food/Rice/36.jpg",
+      "Food/Rice/36.jpg",
+      "Food/Rice/36.jpg"
+    ],
+    [
+      "Food/Rice/36.jpg",
+      "Food/Rice/36.jpg",
+      "Food/Rice/36.jpg"
+    ],
+    [
+      "Food/Rice/18.jpg",
+      "Food/Rice/18.jpg",
+      "Food/Rice/18.jpg",
+      "Food/Rice/20.jpg",
+      "Food/Rice/20.jpg",
+      "Food/Rice/20.jpg",
+      "Food/Rice/22.jpg",
+      "Food/Rice/22.jpg"
+    ]
+  ],
+  "dividers": [
+    0.31,
+    0.53,
+    0.67
+  ]
+}
