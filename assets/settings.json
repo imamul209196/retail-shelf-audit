@@ -1,0 +1,13 @@
+{
+  "detector_settings": {
+    "imgsz": 480,
+    "conf": 0.05,
+    "iou": 0.7,
+    "max_det": 1000
+  },
+  "filter_settings": {
+    "min_conf": 0.15,
+    "nms_iou": 0.35
+  },
+  "rejection_threshold": 0.7222846448421478
+}
